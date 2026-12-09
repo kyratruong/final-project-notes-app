@@ -1,0 +1,5 @@
+@import "tailwindcss";
+/* when parent has dark class = dark style on */
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* // Import Tailwind CSS and set up dark mode variant. */
